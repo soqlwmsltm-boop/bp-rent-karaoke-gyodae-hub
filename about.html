@@ -1,20 +1,163 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <title>교대 노래방 - 전문가 가이드</title>
-    <meta name="description" content="교대 지역의 노래방을 특징·가격·이용법 별로 정리한 전문가 가이드">
-    <meta name="keywords" content="교대 노래방, 노래방 가격, 노래방 이용법">
-    <link rel="canonical" href="https://karaoke-gyodae-hub.xyz/about.html">
-    <meta property="og:title" content="교대 노래방 - 전문가 가이드">
-    <meta property="og:description" content="교대 지역의 노래방을 특징·가격·이용법 별로 정리한 전문가 가이드">
-    <meta property="og:url" content="https://karaoke-gyodae-hub.xyz/about.html">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://karaoke-gyodae-hub.xyz/image/intro.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>교대 노래방 - 전문가 가이드</title>
+  <meta name="description" content="교대 지역의 노래방을 특징·가격·이용법 별로 정리한 전문가 가이드">
+  <link rel="canonical" href="https://karaoke-gyodae-hub.xyz/about.html">
+  <meta property="og:title" content="교대 노래방 - 전문가 가이드">
+  <meta property="og:description" content="교대 지역의 노래방을 특징·가격·이용법 별로 정리한 전문가 가이드">
+  <meta property="og:url" content="https://karaoke-gyodae-hub.xyz/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://karaoke-gyodae-hub.xyz/images/hero.webp">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+/* 기본 타이포그래피 */
+html {font-size: 100%;}
+body {
+ margin:0;
+ font-family: 'Noto Serif KR', serif;
+ background:#f9f4ec;
+ color:#1c1108;
+ line-height:1.7;
+}
+h1,h2,h3 {
+ font-family: 'Playfair Display', serif;
+ margin-top:0;
+}
+h1{font-size:2.5rem;}
+h2{font-size:2rem;margin-top:2rem;}
+h3{font-size:1.75rem;margin-top:1.5rem;}
+/* 레이아웃 스페이싱 */
+section{padding:96px 0;}
+.t-list-33ia{gap:48px;}
+.n-body-htev-gap{margin-bottom:120px;}
+/* 헤더 */
+.m-wrap-y3mr{
+ background:#1c1108;
+ color:#f9f4ec;
+ padding:24px 48px;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.m-wrap-y3mr a{color:#9a7a3a;text-decoration:none;margin-right:1rem;}
+/* 네비게이션 */
+.q-main-xydo input{display:none;}
+.q-main-xydo label{
+ display:none;
+ cursor:pointer;
+ font-size:1.5rem;
+}
+.q-main-xydo ul{
+ list-style:none;
+ margin:0;
+ padding:0;
+ display:flex;
+}
+.q-main-xydo li{margin-right:2rem;}
+@media (max-width:768px){
+ .q-main-xydo label{display:block;}
+ .q-main-xydo ul{
+ flex-direction:column;
+ display:none;
+ }
+ .q-main-xydo input:checked + ul{display:flex;}
+}
+/* 히어로 */
+.n-body-tj4l{
+ background:#1c1108;
+ color:#f9f4ec;
+ text-align:center;
+ padding:120px 24px;
+ position:relative;
+}
+.n-body-tj4l::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ background-image: repeating-linear-gradient(45deg,rgba(255,255,255,0.05) 0,rgba(255,255,255,0.05) 1px,transparent 1px,transparent 20px);
+ opacity:0.4;
+}
+.n-body-tj4l h1{font-size:3rem;margin-bottom:0.5rem;}
+.n-body-tj4l p{font-size:1.25rem;max-width:800px;margin:auto;}
+/* 드롭캡 */
+.n-nav-w5er p:first-letter{
+ float:left;
+ font-size:4rem;
+ line-height:1;
+ margin-right:0.1em;
+ font-family:'Playfair Display', serif;
+ color:#9a7a3a;
+}
+/* 라벨 */
+.n-top-rd47{font-variant:small-caps;color:#9a7a3a;margin-right:0.5rem;}
+/* 이중 테두리 카드 */
+.r-side-6vco-border{
+ border:4px double #9a7a3a;
+ padding:24px;
+ margin:24px 0;
+}
+/* 타임라인 */
+.r-foot-j6ow{position:relative;padding-left:2rem;}
+.r-foot-j6ow::before{
+ content:"";
+ position:absolute;
+ left:0.5rem;
+ top:0;
+ bottom:0;
+ width:2px;
+ background:#9a7a3a;
+}
+.r-foot-j6ow-item{
+ margin-bottom:1.5rem;
+ position:relative;
+}
+.r-foot-j6ow-item::before{
+ content:"Ⅰ";
+ position:absolute;
+ left:-1.2rem;
+ top:0;
+ font-weight:bold;
+ color:#9a7a3a;
+ font-family:'Playfair Display',serif;
+}
+/* 푸터 */
+.n-body-hh0o{
+ background:#1c1108;
+ color:#f9f4ec;
+ text-align:center;
+ padding:24px;
+ font-size:0.875rem;
+}
+</style>
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+  <div class="container">
     <header class="m-wrap-y3mr">
+ <nav class="q-main-xydo">
+ <input type="checkbox" id="nav-toggle">
+ <label for="nav-toggle">☰ 메뉴</label>
+ <ul>
+ <li><a href="#shirtroom">교대 셔츠룸</a></li>
+ <li><a href="#roomsalon">교대 룸싸롱</a></li>
+ <li><a href="#tenpro">교대 텐프로</a></li>
+ <li><a href="#tencafe">교대 텐카페</a></li>
+ <li><a href="#jjum">교대 쩜오</a></li>
+ <li><a href="#hyper">교대 하이퍼블릭</a></li>
+ <li><a href="#fullsalon">교대 풀싸롱</a></li>
+ <li><a href="#karaoke">교대 가라오케</a></li>
+ <li><a href="#singroom">교대 노래방</a></li>
+ <li><a href="#bizclub">교대 비즈니스클럽</a></li>
+ <li><a href="#massage">교대 마사지</a></li>
+ <li><a href="#pub">교대 펍</a></li>
+ </ul>
+ </nav>
+</header>
+    <main>
+<header class="m-wrap-y3mr">
         <nav>
             <ul>
                 <li><a href="#">홈</a></li>
@@ -39,5 +182,7 @@
     <footer class="n-body-htev-gap">
         <p>&copy; 2023 교대 노래방</p>
     <p style="margin-top:16px;font-size:.78rem;opacity:.55"><a href="https://t.me/ghostvesselspace" target="_blank" rel="nofollow noopener" style="color:#94a3b8;text-decoration:none">사이트 렌탈 문의</a> · <a href="mailto:dydrkrtks7@gmail.com" rel="nofollow" style="color:#94a3b8;text-decoration:none">dydrkrtks7@gmail.com</a></p></footer>
+    </main>
+  </div>
 </body>
 </html>

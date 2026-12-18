@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://karaoke-gyodae-hub.xyz/sitemap.xml
-Sitemap: https://karaoke-gyodae-hub.xyz/sitemap-pages.xml
 Sitemap: https://karaoke-gyodae-hub.xyz/sitemap-index.xml
+
+Sitemap: https://karaoke-gyodae-hub.xyz/sitemap-pages.xml
